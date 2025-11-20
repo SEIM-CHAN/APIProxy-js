@@ -1,0 +1,22 @@
+{
+  "name": "apiproxy-js",
+  "version": "1.0.0",
+  "description": "Node.jsスクラッチで実装したAPI Proxyサーバー",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "api",
+    "proxy",
+    "nodejs",
+    "http",
+    "https"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
